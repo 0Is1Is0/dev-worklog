@@ -1,0 +1,221 @@
+{
+  "main": {
+    "id": "9baf8030ad15f3a3",
+    "type": "split",
+    "children": [
+      {
+        "id": "b33d88f0d0861fc8",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b3c0f9e5e06a75f9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Kafka/2017-02-25-Kafka常用命令大全.md",
+                "mode": "source",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "2017-02-25-Kafka常用命令大全"
+            }
+          },
+          {
+            "id": "0e98229e2decb7f2",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "README.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "README"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "1ff98842e237bad2",
+    "type": "split",
+    "children": [
+      {
+        "id": "be7d176e22c25189",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "baa5a537b25c94e7",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "e8ae18c85c3503a4",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "adc7c632db1f3f77",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "ed66d5a67603c4b7",
+    "type": "split",
+    "children": [
+      {
+        "id": "44020151a7a94fca",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "91e2638d18153e95",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "写简历/2024-04-07-重返职场，重新写简历.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "反向链接"
+            }
+          },
+          {
+            "id": "53042ab19d185924",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "写简历/2024-04-07-重返职场，重新写简历.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "出链"
+            }
+          },
+          {
+            "id": "3a7c4ada4e759890",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "4fc1b47542cf92ff",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "b5602978158a3a24",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "写简历/2024-04-07-重返职场，重新写简历.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false
+    }
+  },
+  "active": "baa5a537b25c94e7",
+  "lastOpenFiles": [
+    "_config.yml",
+    "新建文件夹",
+    "新建文本文档.txt",
+    "Kafka/2017-02-25-Kafka常用命令大全.md",
+    "README.md",
+    "分布式设计/2015-06-29-一个消息队列应该具有的功能.md",
+    "写简历/2024-04-07-重返职场，重新写简历.md",
+    "写简历/Java_10年+_宋鑫_长江大学_18194089585.pdf",
+    "写简历/2024-04-05-简历中的项目经历怎么写最好？.md",
+    "写简历/未命名.md",
+    "写简历/2021-05-09-程序员简历之道.md",
+    "写简历/2021-08-13-怎么写简历才能提高拿Offer几率.md"
+  ]
+}
